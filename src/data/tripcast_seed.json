@@ -1,0 +1,66 @@
+{
+  "destinations": [
+    {
+      "id": "dest-murree",
+      "name": "Murree",
+      "region": "Punjab",
+      "elevation": 2291,
+      "latitude": 33.907,
+      "longitude": 73.3943
+    },
+    {
+      "id": "dest-naran",
+      "name": "Naran",
+      "region": "Khyber Pakhtunkhwa",
+      "elevation": 2409,
+      "latitude": 34.9093,
+      "longitude": 73.6507
+    },
+    {
+      "id": "dest-hunza",
+      "name": "Hunza",
+      "region": "Gilgit-Baltistan",
+      "elevation": 2438,
+      "latitude": 36.3167,
+      "longitude": 74.65
+    },
+    {
+      "id": "dest-skardu",
+      "name": "Skardu",
+      "region": "Gilgit-Baltistan",
+      "elevation": 2228,
+      "latitude": 35.2971,
+      "longitude": 75.6333
+    }
+  ],
+  "defaultPackingItems": [
+    { "id": "pack-1", "name": "CNIC / Student ID Card", "packed": true, "isSuggested": false },
+    { "id": "pack-2", "name": "First Aid Kit & Basic Meds", "packed": false, "isSuggested": false },
+    { "id": "pack-3", "name": "Power Bank & Charging Cables", "packed": false, "isSuggested": false },
+    { "id": "pack-4", "name": "Reusable Water Bottle", "packed": false, "isSuggested": false },
+    { "id": "pack-5", "name": "Hiking / Grip Shoes", "packed": false, "isSuggested": false },
+    { "id": "pack-6", "name": "Sunglasses & Sunscreen", "packed": false, "isSuggested": false }
+  ],
+  "initialTrips": [
+    {
+      "id": "trip-101",
+      "title": "Winter Break in Hunza",
+      "destinationId": "dest-hunza",
+      "destinationName": "Hunza",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-27",
+      "travellers": 6,
+      "budget": 150000,
+      "transport": "Van",
+      "notes": "Stop at Besham and Chilas for overnight rest. Visit Attabad Lake and Eagle's Nest.",
+      "checklist": [
+        { "id": "c-1", "name": "CNIC / Student ID Card", "packed": true, "isSuggested": false },
+        { "id": "c-2", "name": "First Aid Kit & Basic Meds", "packed": false, "isSuggested": false },
+        { "id": "c-3", "name": "Power Bank & Charging Cables", "packed": true, "isSuggested": false },
+        { "id": "c-4", "name": "Reusable Water Bottle", "packed": false, "isSuggested": false },
+        { "id": "c-5", "name": "Hiking / Grip Shoes", "packed": false, "isSuggested": false },
+        { "id": "c-6", "name": "Sunglasses & Sunscreen", "packed": false, "isSuggested": false }
+      ]
+    }
+  ]
+}
